@@ -1,8 +1,11 @@
-FastAPI
-Uvicorn
-SQLAlchemy
-Pydantic
+fastapi
+uvicorn[standard]
+sqlalchemy
+pydantic
 pydantic-settings
-python-jose
-bcrypt
+python-jose[cryptography]
+pwdlib[argon2]
 python-multipart
+email-validator
+pytest
+httpx
