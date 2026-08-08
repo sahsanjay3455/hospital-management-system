@@ -1,0 +1,8 @@
+FastAPI
+Uvicorn
+SQLAlchemy
+Pydantic
+pydantic-settings
+python-jose
+bcrypt
+python-multipart
